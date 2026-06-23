@@ -1,0 +1,17 @@
+<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fbe8c8"/>
+      <stop offset="55%" stop-color="#f3a261"/>
+      <stop offset="100%" stop-color="#1b6e8c"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#g1)"/>
+  <circle cx="320" cy="80" r="34" fill="#fff3da" opacity="0.9"/>
+  <path d="M0 230 Q100 200 200 230 T400 230 V400 H0 Z" fill="#0f5a76"/>
+  <path d="M0 260 Q100 235 200 260 T400 260 V400 H0 Z" fill="#0c4862"/>
+  <path d="M30 290 Q70 280 110 290" stroke="#cdeefb" stroke-width="3" fill="none" opacity="0.6"/>
+  <path d="M220 310 Q260 300 300 310" stroke="#cdeefb" stroke-width="3" fill="none" opacity="0.6"/>
+  <rect x="0" y="340" width="400" height="60" fill="#0b1f24"/>
+  <text x="200" y="375" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#f7f3ea">RK Beach</text>
+</svg>

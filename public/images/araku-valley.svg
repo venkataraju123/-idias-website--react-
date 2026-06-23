@@ -1,0 +1,14 @@
+<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g4" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e9f3df"/>
+      <stop offset="100%" stop-color="#4a7c4e"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#g4)"/>
+  <polygon points="0,260 100,150 180,230 260,130 400,260" fill="#7fa86e" opacity="0.85"/>
+  <polygon points="0,300 140,190 230,280 320,170 400,300" fill="#5a8a55" opacity="0.9"/>
+  <polygon points="0,340 160,250 260,330 400,260 400,400 0,400" fill="#365e3c"/>
+  <rect x="0" y="340" width="400" height="60" fill="#1f3a24"/>
+  <text x="200" y="375" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#f7f3ea">Araku Valley</text>
+</svg>

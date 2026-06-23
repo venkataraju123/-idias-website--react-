@@ -1,0 +1,18 @@
+<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g5" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e6cda3"/>
+      <stop offset="100%" stop-color="#6b4423"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#g5)"/>
+  <path d="M0 380 Q200 80 400 380 Z" fill="#3c2415"/>
+  <path d="M60 380 Q200 160 340 380 Z" fill="#52311c"/>
+  <polygon points="120,200 132,260 108,260" fill="#caa874"/>
+  <polygon points="200,180 215,250 185,250" fill="#caa874"/>
+  <polygon points="270,210 282,265 258,265" fill="#caa874"/>
+  <polygon points="160,300 172,250 148,250" fill="#caa874"/>
+  <polygon points="250,310 262,260 238,260" fill="#caa874"/>
+  <rect x="0" y="340" width="400" height="60" fill="#2a1810"/>
+  <text x="200" y="375" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#f7f3ea">Borra Caves</text>
+</svg>
