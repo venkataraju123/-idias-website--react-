@@ -102,12 +102,35 @@ export default function HeroHeader() {
       {/* ─── STICKY NAV ─── */}
       <header className={`hh-header ${navScrolled ? "scrolled" : ""}`}>
         <nav className="hh-nav">
-          <a href="#top" className="hh-brand">
-            <img
-              src="https://media.canva.com/v2/image-resize/format:PNG/height:158/quality:100/uri:ifs%3A%2F%2FM%2Fd37440da-afb9-4f13-9e06-00404aed12ff/watermark:F/width:422?csig=AAAAAAAAAAAAAAAAAAAAACISessEegAZdfl8ETr3MZyVxu-dmjmHUIaQM5jR8z3H&exp=1782228132&osig=AAAAAAAAAAAAAAAAAAAAAISKoJuWehaZv8ezTPxSivO_yvDong7r-5chwLCjDOGf&signer=media-rpc&x-canva-quality=screen_3x"
-              alt="i-DEALAB"
-              className="hh-brand-logo"
-            />
+          <a href="#top" className="hh-brand" aria-label="IDIAS Global Conferences">
+            <svg className="hh-brand-logo-svg hh-brand-logo" viewBox="0 0 260 70" fill="none" xmlns="http://www.w3.org/2000/svg">
+              {/* Orange Head Silhouette facing left */}
+              <path d="M 46,15 C 38,15 31,18 27,24 C 25,27 24.5,30 22.5,31.5 C 20.5,33 19,34 19,35.5 C 19,37 20.5,38 22.5,39.5 C 24.5,41 25,44 27,47 C 31,53 38,56 46,56 C 49,56 52,54 54,51 C 56,48 57,44 57,39 C 57,34 56,30 54,27 C 52,24 49,15 46,15 Z" fill="#ff7c43" />
+              
+              {/* Page fold curl inside the head (white/grey gradient) */}
+              <path d="M 44,22 C 38,22 34,26 34,31 C 34,38 38,42 44,42 C 48,42 51,39 51,35 C 51,31 48,22 44,22 Z" fill="url(#foldGrad)" />
+              <path d="M 44,22 C 46,25 48,28 51,31 C 48,31 46,28 44,22 Z" fill="#e0e0e0" opacity="0.7" />
+
+              {/* Vertical separator line - inherits currentColor! */}
+              <line x1="72" y1="12" x2="72" y2="58" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" />
+
+              {/* IDIAS Text (All-caps, bold serif font) - inherits currentColor! */}
+              <text x="84" y="32" fontFamily="'Fraunces', 'Georgia', serif" fontWeight="900" fontSize="24" fill="currentColor" letterSpacing="0.04em">IDIAS</text>
+
+              {/* Global subtext - inherits currentColor! */}
+              <text x="84" y="46" fontFamily="'Inter', 'Helvetica Neue', sans-serif" fontWeight="600" fontSize="10" fill="currentColor" letterSpacing="0.05em">Global</text>
+
+              {/* Conferences subtext - inherits currentColor! */}
+              <text x="84" y="57" fontFamily="'Inter', 'Helvetica Neue', sans-serif" fontWeight="600" fontSize="10" fill="currentColor" letterSpacing="0.05em">Conferences</text>
+
+              <defs>
+                <linearGradient id="foldGrad" x1="34" y1="31" x2="51" y2="31" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stopColor="#ffffff" />
+                  <stop offset="60%" stopColor="#f5f5f5" />
+                  <stop offset="100%" stopColor="#d6d6d6" />
+                </linearGradient>
+              </defs>
+            </svg>
           </a>
 
           <ul className={`hh-nav-links ${navOpen ? "open" : ""}`} id="navLinks">

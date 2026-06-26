@@ -107,4 +107,4 @@ export const vizagHighlights = [
 
 
 
-export const brand = { name: "i-DEALAB", tag: "VOL.06" };
+export const brand = { name: "IDIAS", tag: "Global Conferences" };
